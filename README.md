@@ -12,7 +12,7 @@ An **aspiring AI Engineer**, studying in the **CSE department**, who enjoys buil
 - 🧠 Exploring **Machine Learning and Deep Learning** for network intrusion detection
 - ☕ Experienced with desktop application development in **Java, JavaFX, and MySQL**
 - 🤝 Open to collaborating on student, web, and open-source projects
-- 💻 Visit my terminal-style portfolio: **[portfolio-md-mahmud-hossain.vercel.app](https://portfolio-md-mahmud-hossain.vercel.app)**
+- 💻 Visit my terminal-style portfolio: **[portfolio-md-mahmud-hossain.vercel.app](https://mahmudhossain.vercel.app)**
 
 ---
 
