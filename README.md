@@ -65,7 +65,7 @@ An **aspiring AI Engineer**, studying in the **CSE department**, who enjoys buil
 | **[Terminal Portfolio](https://github.com/mmhriad/Portfolio)** | Interactive portfolio where visitors type commands to explore my work. | `React` `Vite` `Tailwind CSS` | [Repo](https://github.com/mmhriad/Portfolio) · [Live](https://portfolio-md-mahmud-hossain.vercel.app) |
 | **[Point of Sale System](https://github.com/mmhriad/Point-of-Sale-System)** | Desktop POS for sales, billing, products, and inventory. | `Java` `JavaFX` `MySQL` | [Repo](https://github.com/mmhriad/Point-of-Sale-System) |
 | **[University Management System](https://github.com/mmhriad/University-Management-System)** | Console app with Admin, Teacher, and Student portals for registration, attendance, marks, and grades. | `8086 Assembly` `emu8086` | [Repo](https://github.com/mmhriad/University-Management-System) |
-| **[Circuit Design](https://github.com/mmhriad/Hossain_Circuit_Design)** | BJT and MOSFET circuit simulations, including a common-emitter amplifier and output characteristics. | `TINA-TI` | [Repo](https://github.com/mmhriad/Hossain_Circuit_Design) |
+| **[Electronic Circuit Design](https://github.com/mmhriad/Electronic-Circuit-Design)** | BJT and MOSFET circuit simulations, including a common-emitter amplifier and output characteristics. | `TINA-TI` | [Repo](https://github.com/mmhriad/Electronic-Circuit-Design) |
 
 ---
 
